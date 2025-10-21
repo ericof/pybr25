@@ -1,0 +1,82 @@
+{
+  "@id": "/fotos",
+  "@type": "Document",
+  "UID": "f356c299defb46f1828bb42d4cbce660",
+  "allow_discussion": null,
+  "blocks": {
+    "371e24bd-78ca-4af2-b8c9-61147de65c52": {
+      "@type": "listing",
+      "headlineTag": "h2",
+      "styles": {},
+      "theme": "grey",
+      "variation": "grid"
+    },
+    "8300697b-92df-455e-b386-b1705986102b": {
+      "@type": "description"
+    },
+    "8d04c910-19bc-4099-8f77-482d3e044a94": {
+      "@type": "slate"
+    },
+    "f5884eed-362f-4d25-af2b-6991788ecfc7": {
+      "@type": "title"
+    }
+  },
+  "blocks_layout": {
+    "items": [
+      "f5884eed-362f-4d25-af2b-6991788ecfc7",
+      "8300697b-92df-455e-b386-b1705986102b",
+      "371e24bd-78ca-4af2-b8c9-61147de65c52",
+      "8d04c910-19bc-4099-8f77-482d3e044a94"
+    ]
+  },
+  "changeNote": "",
+  "contributors": [],
+  "created": "2025-10-21T18:33:55+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "Minhas fotos",
+  "effective": "2025-10-21T18:39:39+00:00",
+  "exclude_from_nav": false,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "fotos",
+  "is_folderish": true,
+  "language": "##DEFAULT##",
+  "layout": "document_view",
+  "lock": {
+    "locked": false,
+    "stealable": true
+  },
+  "modified": "2025-10-21T18:40:31+00:00",
+  "nav_title": null,
+  "preview_caption_link": null,
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "title": "Fotos",
+  "type_title": "Page",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2025-10-21T18:33:55+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2025-10-21T18:39:39+00:00"
+      }
+    ]
+  },
+  "working_copy": null,
+  "working_copy_of": null
+}

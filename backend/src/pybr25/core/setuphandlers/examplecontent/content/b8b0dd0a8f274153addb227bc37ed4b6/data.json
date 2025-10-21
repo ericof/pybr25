@@ -1,0 +1,78 @@
+{
+  "@id": "/fotos/plone-conference-2025",
+  "@type": "Document",
+  "UID": "b8b0dd0a8f274153addb227bc37ed4b6",
+  "allow_discussion": null,
+  "blocks": {
+    "c8925a25-b9ed-4093-99a3-2690f707e25f": {
+      "@type": "slate"
+    },
+    "caf23465-12bf-4e68-be26-e9029ece9113": {
+      "@type": "title"
+    },
+    "fe88c4b8-7f2a-4616-b9e5-5e4648a46459": {
+      "@type": "listing",
+      "headlineTag": "h2",
+      "styles": {},
+      "theme": "default",
+      "variation": "grid"
+    }
+  },
+  "blocks_layout": {
+    "items": [
+      "caf23465-12bf-4e68-be26-e9029ece9113",
+      "fe88c4b8-7f2a-4616-b9e5-5e4648a46459",
+      "c8925a25-b9ed-4093-99a3-2690f707e25f"
+    ]
+  },
+  "changeNote": "",
+  "contributors": [],
+  "created": "2025-10-21T18:40:10+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2025-10-21T18:40:14+00:00",
+  "exclude_from_nav": false,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "plone-conference-2025",
+  "is_folderish": true,
+  "language": "##DEFAULT##",
+  "layout": "document_view",
+  "lock": {
+    "locked": false,
+    "stealable": true
+  },
+  "modified": "2025-10-21T18:43:00+00:00",
+  "nav_title": "Plone Conf 2025",
+  "preview_caption_link": null,
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "title": "Plone Conference 2025",
+  "type_title": "Page",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2025-10-21T18:40:10+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2025-10-21T18:40:14+00:00"
+      }
+    ]
+  },
+  "working_copy": null,
+  "working_copy_of": null
+}

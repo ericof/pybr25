@@ -1,0 +1,39 @@
+{
+  "@id": "/fotos/plone-conference-2025/20251016_162141.jpg",
+  "@type": "Image",
+  "UID": "aaea6146a9c74aed98fd6a76587d2a57",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2025-10-21T18:34:09+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": null,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "20251016_162141.jpg",
+  "image": {
+    "blob_path": "aaea6146a9c74aed98fd6a76587d2a57/image/20251016_162141.jpg",
+    "content-type": "image/png",
+    "filename": "20251016_162141.jpg",
+    "height": 2170,
+    "size": 11624988,
+    "width": 3859
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2025-10-21T18:53:39+00:00",
+  "review_state": null,
+  "rights": "",
+  "subjects": [],
+  "title": "Plone Conference 2025 - 01",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

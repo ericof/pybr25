@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "from_attribute": "isReferencing",
+    "from_uuid": "a2493b0c7add4771970424e1b939d20e",
+    "to_uuid": "3c6391e10c8140cd98bd5344dc6881cf"
+  },
+  {
+    "from_attribute": "preview_image_link",
+    "from_uuid": "b8b0dd0a8f274153addb227bc37ed4b6",
+    "to_uuid": "d5ce0428859a408787c8c8dc73432929"
+  }
+]
